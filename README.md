@@ -2,4 +2,4 @@
 
 Creating weird things w/ [@naitokuraudo](https://github.com/naitokuraudo).
 
-Dive into my repos — you might just find something useful.
+Some of them even work.
